@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+}
+
+.homePage {
+  min-height: 100vh;
+  background-image: url('/background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.rightAllignedButtons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 20px 50px 0 0;
+}
+
+.homeHeader a,
+.homeHeader a:visited {
+  font-size: 32px;
+  color: black;
+  font-family: fantasy;
+  text-decoration: none;
+}
+
+.homeHeader a:hover {
+  opacity: 0.7;
+}
