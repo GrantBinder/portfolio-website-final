@@ -10,6 +10,11 @@ body {
   background-repeat: no-repeat;
 }
 
+.projectPage{
+    min-height: 100vh;
+    background-color: hsl(40,100%,57%);
+}
+
 .rightAllignedButtons {
   display: flex;
   align-items: center;
@@ -27,4 +32,31 @@ body {
 
 .homeHeader a:hover {
   opacity: 0.7;
+}
+
+.backHome a,
+.backHome a:visited {
+  font-size: 32px;
+  color: black;
+  font-family: fantasy;
+  text-decoration: none;
+}
+
+.backHome a:hover {
+  opacity: 0.7;
+}
+.textHeader{
+    font-size: 28px;
+    color: black;
+    font-family: monospace;
+}
+.textSubHeader{
+    font-size: 22px;
+    color:black;
+    font-family: monospace;
+}
+.text{
+    font-size: 16px;
+    color: black;
+    font-family: monospace;
 }
