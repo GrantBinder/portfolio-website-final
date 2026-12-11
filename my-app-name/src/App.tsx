@@ -20,8 +20,9 @@ function Projects() {
         <Link to="/">Back home</Link>
       </div>
       <div className='textHeader'><br />Projects:</div>
-      <div className='textSubHeader'><br />Sheep Herder</div>
+      <div className='textSubHeader'><br />Sheep Herder(Game Jam)</div>
       <div className='text'>
+        <img src="public/homeScreenSheep.png" alt="Home Screen with Sheep" className='img'></img>
         <br />Sheep Herder was a simple sokoban game entered into Trijam #389 in which me and my suitmate worked
         together and only had 3 hours each(due to the game jam restriction) to create a game that is simple in concept,
         yet still fun to play. The theme was sheep for this game jam, and since we both recently got into Baba is You,
@@ -38,11 +39,20 @@ function Projects() {
         in levels two and three. My favorite levels were levels 5 and 6 in which 5 is a difficult yet possible level
         that involves rearranging the sheep in a weird way and the 6th level is the exact same as level 5 but with more
         sheep so that it introduces a new challenge in which the player must put the sheep in the 3x3 area in a certain way
-        so that they can all fit inside of the box. Looking back, we planned to add a star system with a certain amount of 
+        so that they can all fit inside of the box. 
+        <img src="public/level5Sheep.png" alt="Level 5 with a small level with a lot of sheep and boxes" className='img'></img>
+        <img src="public/favoriteLevelSheep.png" alt="Level 6 with a small level with a even more sheep and boxes" className='img'></img>
+        Looking back, we planned to add a star system with a certain amount of 
         moves, but we ran out of time before we could implement this and I definetly wish we did this. Overall, it was a super fun
         project and a great game jam as we got 5th overall with 1st in gameplay(which I was super psyched about) and 3rd in theme
         which was a good sign that we were still able to reflect the theme in the gameplay. We didn't do the best in art and music 
-        because neither of us knew how to do it at the time, but it was fun to make these things from scratch.INCLUDE LINK
+        because neither of us knew how to do it at the time, but it was fun to make these things from scratch.<br />
+        <a href="https://ternary348.itch.io/shepherd">Click Here To Play Sheep Herder</a><br />
+        <img src="public/endScreenSheep.png" alt="End screen with alright score, undos, and total moves" className='img'></img>
+      </div>
+      <div className='textSubHeader'><br />Dartuna(Game Studio Club)</div>
+      <div className='text'>
+        
       </div>
     </div>
   );
