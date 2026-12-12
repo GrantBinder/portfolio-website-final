@@ -54,16 +54,19 @@ function Projects() {
       </div>
       <div className='textSubHeader'><br />Dartuna(Game Studio Club)</div>
       <div className='text'>
-        <img src="public/ConceptSketchDartuna.png" alt="Original Concept Art for Dartuna" className='img'></img>
+        <img src="public/ConceptSketchDartuna.png" alt="Original Concept Art for Dartuna" className='img'></img><br />
         Dartuna was a game project I was a project lead for in game studio club. I really wanted to make a game, so I decided to look
         inside my long list of game ideas and pick one of my favorite ideas which was a Darts Roguelike. I ended up getting two people to
         join my project who were my suitmate and a very experienced in Unity, but wanted to learn some Godot. During this project, I had to try
         and organize our group to make sure that people weren't overstepping on others work. and be able to divide and conquer the project. I set
-        our goal for the project as getting the basic dartboard mechanics working and maybe some player interaction as a minimum viable product. We ended 
-        up reaching that goal in the very end, and I am still going to continue working on this in my spare time in order to try and get it to be actually playable
-        by the end of the next semester hopefully. Below is a video of the state of the game at the end of semester check in. I explained this in person, but
-        the enemy's programmed actions were to buff itself, debuff you, and then attack for 30 damage every single turn. The terminal below shows my actions that I'm doing
-        on the dartboard. Also, during the demonstration I turned off the recoil, so I could aim while recording to properly show my actions. 
+        our goal for the project as getting the basic dartboard mechanics working and maybe some player interaction as a minimum viable product. 
+        <a href="https://docs.google.com/document/d/1MyXfluzFrRfUFt5z4ivkRaCGs-Ng6DKQULPgygp1wos/edit?usp=sharing">Click Here to look at the initial plans for 
+        the project. </a>
+        We ended up reaching that goal in the very end, and I am still going to continue working on this in my spare time in order to try and get 
+        it to be actually playable by the end of the next semester hopefully. Below is a video of the state of the game at the end of semester check in. 
+        I explained this in person, but the enemy's programmed actions were to buff itself, debuff you, and then attack for 30 damage every single turn. 
+        The terminal below shows my actions that I'm doing on the dartboard. Also, during the demonstration I turned off the recoil, so I could aim while 
+        recording to properly show my actions. 
         <a href="https://youtu.be/txIdlpPYap4">Click Here to Watch a Dartuna Demonstration. </a>
         This game taugth me a lot of things and the ways I contributed to this project were making an animated reticle that has recoil mechanics so that you
         can hold down for 3 seconds before it fires; working framework for the players, enemies, and items(which haven't been implemented yet); and creating hit detection for 
@@ -75,7 +78,7 @@ function Projects() {
         a lot of inheritance, subclasses, and creating some instances for testing. It was difficult to figure what I wanted all of the instance variables to be, but it ended up shaping
         up pretty nicely. The part I'm most proud of was trying to figure out how to do hit detection for the different sectors of the dartboard. In order to figure this out, 
         I booted up desmos and tried making a bunch of lines to mimic the sectors of the dartboard, and make sure that I could find a pattern in these equations, so that I could more easily
-        implement it into a for loop to check if the dart falls in each individual sector. This was a super fun puzzle to solve and I really enjoyed seeing it up and running in the very end. 
+        implement it into a for loop to check if the dart falls in each individual sector. This was a super fun puzzle to solve and I really enjoyed seeing it up and running in the very end. <br />
         <img src="public/DesmosDartuna.png" alt="Desmos image showing a dartboard shaped thing" className='img'></img>
         <img src="public/DesmosEqsDartuna.png" alt="Shows some of the equations I made and how I looped through it" className='img'></img>
         <br />The parts of the game my team members helped with were creating the assets like the darts and the dartboard, getting the dart to throw to the actual mouse position/displacement and 
@@ -94,8 +97,8 @@ function About(){
         <div className='textHeader'><br />About Me</div>
         <div className='text'></div>
         Hello, I'm Grant and I'm a Computer Science and Game Development Major in the John Martinson Honors Program at Northeastern University. I'm currently a first-year, and ever since the start of the first  
-        semester I've been trying to have some fun by playing games, watching games, or creating games. I've always loved all aspects of games and my favorite genres are TTRPGs, Rougelites, and other strategy 
-        games. My favorite games are Persona 5 Royal, Sekiro, and Slay the Spire(the first one).
+        semester I've been trying to have some fun by playing games, watching games, and creating games. I've always loved all aspects of games and my favorite genres are TTRPGs, Rougelites, and other strategy 
+        games. My favorite games are Persona 5 Royal, Sekiro, and Slay the Spire(the first one). 
         </div>
     )
 }
