@@ -64,7 +64,7 @@ function SheepHerder(){
           <div className='textHeader'><br />Projects:</div>
         <div className='textSubHeader'><br />Sheep Herder(Game Jam)</div>
         <div className='text'>
-            <img src="public/homeScreenSheep.png" alt="Home Screen with Sheep" className='img'></img>
+            <img src={`${import.meta.env.BASE_URL}homeScreenSheep.png`} alt="Home Screen with Sheep" className='img'></img>
             <br />Sheep Herder was a simple sokoban game entered into Trijam #389 in which me and my suitmate worked
             together and only had 3 hours each(due to the game jam restriction) to create a game that is simple in concept,
             yet still fun to play. The theme was sheep for this game jam, and since we both recently got into Baba is You,
@@ -82,15 +82,15 @@ function SheepHerder(){
             that involves rearranging the sheep in a weird way and the 6th level is the exact same as level 5 but with more
             sheep so that it introduces a new challenge in which the player must put the sheep in the 3x3 area in a certain way
             so that they can all fit inside of the box. <br />
-            <img src="public/level5Sheep.png" alt="Level 5 with a small level with a lot of sheep and boxes" className='img'></img>
-            <img src="public/favoriteLevelSheep.png" alt="Level 6 with a small level with a even more sheep and boxes" className='img'></img>
+            <img src={`${import.meta.env.BASE_URL}level5Sheep.png`} alt="Level 5 with a small level with a lot of sheep and boxes" className='img'></img>
+            <img src={`${import.meta.env.BASE_URL}favoriteLevelSheep.png`} alt="Level 6 with a small level with a even more sheep and boxes" className='img'></img>
             <br />Looking back, we planned to add a star system with a certain amount of 
             moves, but we ran out of time before we could implement this and I definetly wish we did this. Overall, it was a super fun
             project and a great game jam as we got 5th overall with 1st in gameplay(which I was super psyched about) and 3rd in theme
             which was a good sign that we were still able to reflect the theme in the gameplay. We didn't do the best in art and music 
             because neither of us knew how to do it at the time, but it was fun to make these things from scratch.<br />
             <a href="https://ternary348.itch.io/shepherd">Click Here To Play Sheep Herder</a><br />
-            <img src="public/endScreenSheep.png" alt="End screen with alright score, undos, and total moves" className='img'></img>
+            <img src={`${import.meta.env.BASE_URL}endScreenSheep.png`} alt="End screen with alright score, undos, and total moves" className='img'></img>
         </div>
     </div>
     )
@@ -105,7 +105,7 @@ function Dartuna(){
             <div className='textHeader'><br />Projects:</div>
             <div className='textSubHeader'><br />Datuna(Game Studio Club)</div>
             <div className='text'>
-            <img src="public/ConceptSketchDartuna.png" alt="Original Concept Art for Dartuna" className='img'></img><br />
+            <img src={`${import.meta.env.BASE_URL}ConceptSketchDartuna.png`} alt="Original Concept Art for Dartuna" className='img'></img><br />
             Dartuna was a game project I was a project lead for in game studio club. I really wanted to make a game, so I decided to look
             inside my long list of game ideas and pick one of my favorite ideas which was a Darts Roguelike. I ended up getting two people to
             join my project who were my suitmate and a very experienced in Unity, but wanted to learn some Godot. During this project, I had to try
@@ -130,8 +130,8 @@ function Dartuna(){
             up pretty nicely. The part I'm most proud of was trying to figure out how to do hit detection for the different sectors of the dartboard. In order to figure this out, 
             I booted up desmos and tried making a bunch of lines to mimic the sectors of the dartboard, and make sure that I could find a pattern in these equations, so that I could more easily
             implement it into a for loop to check if the dart falls in each individual sector. This was a super fun puzzle to solve and I really enjoyed seeing it up and running in the very end. <br />
-            <img src="public/DesmosDartuna.png" alt="Desmos image showing a dartboard shaped thing" className='img'></img>
-            <img src="public/DesmosEqsDartuna.png" alt="Shows some of the equations I made and how I looped through it" className='img'></img>
+            <img src={`${import.meta.env.BASE_URL}DesmosDartuna.png`} alt="Desmos image showing a dartboard shaped thing" className='img'></img>
+            <img src={`${import.meta.env.BASE_URL}DesmosEqsDartuna.png`} alt="Shows some of the equations I made and how I looped through it" className='img'></img>
             <br />The parts of the game my team members helped with were creating the assets like the darts and the dartboard, getting the dart to throw to the actual mouse position/displacement and 
             sticking into the dartboard(with some logic on outputting where its end position is), a very funny menu screen, and a pixelated shader which I had to adjust myself a slight bit because it was difficult to read 
             the text.
@@ -152,8 +152,7 @@ function Portfolio(){
                 how to make art and did a lot of .css research and github pages troubleshooting. The drawing on the home page took over 10 hours to make and is still in progress, and the conspiracy board art in projects will 
                 grow as I create more projects over the years. The red lines are purely cosmetics to make the drawing look nice, but when I have a lot more projects I will add meaning to them showing my path and how my 
                 projects evolved with me. This portfolio mainly taught me troubleshooting and bug fixing while also making me aware of how different screen sizes can change text/image-positions, so you should keep that in 
-                mind when coding a website. This website I made mainly for myself to see how my progress and skills grow throughout my life which is why I am putting in a lot of effort for something that doesn't need to look 
-                visually appealing, but this will be helpful for showing jobs and others more about myself.
+                mind when coding a website. 
             </div>
         </div>
     )
@@ -166,8 +165,8 @@ function Collator(){
             </div>
             <div className='textHeader'><br />Projects:</div>
             <div className='textSubHeader'><br />Assignment Collator(Oasis)</div>
-            <img src="public/HomeOasis.png" alt="Shows a table with some examples of how the website data would look" className='img'></img><br />
-            <img src="public/CanvasSetupOasis.png" alt="Shows a page describing to users how to set up the canvas API" className='img'></img><br />
+            <img src={`${import.meta.env.BASE_URL}HomeOasis.png`} alt="Shows a table with some examples of how the website data would look" className='img'></img><br />
+            <img src={`${import.meta.env.BASE_URL}CanvasSetupOasis.png`} alt="Shows a page describing to users how to set up the canvas API" className='img'></img><br />
             <div className='text'>
                 This project was a website, made using React, worked on in a group of 4 and with one mentor for the Oasis Club. Although the project never got finished in the very end, I still feel this was a great learning experience
                 for a lot of aspects of coding I had never encountered. The reason why this project never got finished was mainly due to a lack of thinking ahead on everyone's part. Our goal for this project was to be able 
