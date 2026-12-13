@@ -130,7 +130,7 @@ function Dartuna(){
             up pretty nicely. The part I'm most proud of was trying to figure out how to do hit detection for the different sectors of the dartboard. In order to figure this out, 
             I booted up desmos and tried making a bunch of lines to mimic the sectors of the dartboard, and make sure that I could find a pattern in these equations, so that I could more easily
             implement it into a for loop to check if the dart falls in each individual sector. This was a super fun puzzle to solve and I really enjoyed seeing it up and running in the very end. <br />
-            <img src={`${import.meta.env.BASE_URL}DesmosDartuna.png`} alt="Desmos image showing a dartboard shaped thing" className='img'></img>
+            <img src={`${import.meta.env.BASE_URL}DesmosDartuna.png`} alt="Desmos image showing a dartboard shaped thing" className='img'></img><br />
             <img src={`${import.meta.env.BASE_URL}DesmosEqsDartuna.png`} alt="Shows some of the equations I made and how I looped through it" className='img'></img>
             <br />The parts of the game my team members helped with were creating the assets like the darts and the dartboard, getting the dart to throw to the actual mouse position/displacement and 
             sticking into the dartboard(with some logic on outputting where its end position is), a very funny menu screen, and a pixelated shader which I had to adjust myself a slight bit because it was difficult to read 

@@ -12,6 +12,7 @@ body {
 .projectPage{
     min-height: 100vh;
     background-color: hsl(40,100%,57%);
+    padding-bottom: 30px;
 }
 
 .rightAllignedButtons {
