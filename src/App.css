@@ -50,7 +50,8 @@ body {
   top: 49.5%;
   left: 62.5%;
   rotate: -3.2deg;
-  font-size: 2.3vh;
+  font-size: 1.3cqw;
+  white-space: nowrap;
   color: black;
   font-family: 'Bangers', fantasy;
   text-decoration: none;
@@ -65,7 +66,8 @@ body {
   top: 53%;
   left: 23.4%;
   rotate: 6.8deg;
-  font-size: 2.3vh;
+  font-size: 1.25cqw;
+  white-space: nowrap;
   color: black;
   font-family: 'Bangers', fantasy;
   text-decoration: none;
@@ -80,7 +82,8 @@ body {
   top: 73%;
   left: 44%;
   rotate: 1deg;
-  font-size: 2.3vh;
+  font-size: 1.3cqw;
+  white-space: nowrap;
   color: black;
   font-family: 'Bangers', fantasy;
   text-decoration: none;
@@ -95,7 +98,8 @@ body {
   top: 77%;
   left: 77.5%;
   rotate: -3deg;
-  font-size: 2.2vh;
+  font-size: 1.1cqw;
+  white-space: nowrap;
   color: black;
   font-family: 'Bangers', fantasy;
   text-decoration: none;
