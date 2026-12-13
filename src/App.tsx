@@ -43,10 +43,15 @@ function About(){
             </div>
         <div className='textHeader'><br />About Me</div>
         <div className='text'></div>
-        Hello, I'm Grant and I'm a Computer Science and Game Development Major in the John Martinson Honors Program at Northeastern University. I'm currently a first-year, and ever since the start of the first  
-        semester I've been trying to have some fun by playing games, watching games, and creating games. I've always loved all aspects of games and I've been trying my best to learn how to program games in my freetime.
-        I believe that games can genuinely teach values to people whether it is to get people to be mrore outgoing or to teach people how to break down problems and solve them. 
-        My favorite genres are TTRPGs, Rougelites, and other strategy games. My favorite games are Persona 5 Royal, Sekiro, and Slay the Spire(the first one). <br />
+        Hello, I'm Grant Binder and I'm a Computer Science and Game Development Major in the John Martinson Honors Program at Northeastern University. I'm currently a first-year, and am 
+        a part of Game Studio Club, Oasis, Digital Illustration Association, and NUAGE(Northeastern Board Game Club). In my freetime, I've enjoy playing games, watching games, and creating games. 
+        I've always loved all aspects of games whether it be simple mechanics, beautiful world building, or a deep story, and I've been trying my best to learn how to program games in my freetime.
+        I believe that games can genuinely teach values to people whether it is to get people to be more outgoing or to teach people how to solve complex problems and maintain focus. 
+        My favorite genres are TTRPGs, Rougelites, and other strategy games. My favorite games are Persona 5 Royal, Sekiro, and Slay the Spire(the first one). Some random video-game related fun facts 
+        about myself are that I beat Persona 5 Royal(a TTRPG with a party size of 4) with only the Joker(the main character) on the hardest difficulty, I beat ascension 20 heart with Defect in Slay the Spire 
+        first try, and I am #857(there are over 200,000 players total on the leaderboard) on the global leaderboard in the level Zipline in Neon White. I've always loved any game that 
+        requires patience and strategy, and it is the same way I approach coding knowing that if I don't plan ahead and get frustrated when things go wrong my code will end up working well  
+        and looking clean/effecient in the end.
         </div>
     )
 }
@@ -161,6 +166,8 @@ function Collator(){
             </div>
             <div className='textHeader'><br />Projects:</div>
             <div className='textSubHeader'><br />Assignment Collator(Oasis)</div>
+            <img src="public/HomeOasis.png" alt="Shows a table with some examples of how the website data would look" className='img'></img><br />
+            <img src="public/CanvasSetupOasis.png" alt="Shows a page describing to users how to set up the canvas API" className='img'></img><br />
             <div className='text'>
                 This project was a website, made using React, worked on in a group of 4 and with one mentor for the Oasis Club. Although the project never got finished in the very end, I still feel this was a great learning experience
                 for a lot of aspects of coding I had never encountered. The reason why this project never got finished was mainly due to a lack of thinking ahead on everyone's part. Our goal for this project was to be able 
@@ -168,7 +175,8 @@ function Collator(){
                 who made Pawtograder never got back to us on our email asking if there was a free API we could use from that website to help build our own. This was unfortunate, but at least it taught me the importance of 
                 fully checking the possibility of your ideas before you start implementing them. Throughout the project, I acted as the front-end developer and ended up coding the whole website without any previous experience 
                 of web-development. This took a lot of research, but it ended up paying off as I was able to make some framework for the website. I was able to make a table which you could input a list of data into it and 
-                would format the project data inside of it. Learning to code with the back-end developers in mind was very helpful as 
+                would format the project data inside of it. Learning to code with the back-end developers in mind was very helpful as I had to make sure that my code could be easily worked off of by the others even though
+                they never were able to fully finish the back-end of the project. Looking back, the website was definetly not the prettiest to look at, so it definetly taught me the importance of making a good looking website.
             </div>
         </div>
     )

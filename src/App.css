@@ -87,6 +87,21 @@ body {
 .portfolioButton a:hover {
   opacity: 0.7;
 }
+.collatorButton a,
+.collatorButton a:visited {
+  position: absolute;
+  margin: 0;
+  top: 77%;
+  left: 77.5%;
+  rotate: -3deg;
+  font-size: 14px;
+  color: black;
+  font-family: fantasy;
+  text-decoration: none;
+}
+.collatorButton a:hover {
+  opacity: 0.7;
+}
 .backHome a,
 .backHome a:visited {
   font-size: 32px;
