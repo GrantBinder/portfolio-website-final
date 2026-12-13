@@ -44,8 +44,8 @@ function About(){
         <div className='textHeader'><br />About Me</div>
         <div className='text'></div>
         Hello, I'm Grant Binder and I'm a Computer Science and Game Development Major in the John Martinson Honors Program at Northeastern University. I'm currently a first-year, and am 
-        a part of Game Studio Club, Oasis, Digital Illustration Association, and NUAGE(Northeastern Board Game Club). In my freetime, I've enjoy playing games, watching games, and creating games. 
-        I've always loved all aspects of games whether it be simple mechanics, beautiful world building, or a deep story, and I've been trying my best to learn how to program games in my freetime.
+        a part of Game Studio Club, Oasis, Digital Illustration Association, and NUAGE(Northeastern Board Game Club). In my freetime, I enjoy playing games, watching games, and creating games. 
+        I've always loved all aspects of games whether it be simple mechanics, beautiful world building, or a deep story, and I've been trying my best to learn how to program games in my free time.
         I believe that games can genuinely teach values to people whether it is to get people to be more outgoing or to teach people how to solve complex problems and maintain focus. 
         My favorite genres are TTRPGs, Rougelites, and other strategy games. My favorite games are Persona 5 Royal, Sekiro, and Slay the Spire(the first one). Some random video-game related fun facts 
         about myself are that I beat Persona 5 Royal(a TTRPG with a party size of 4) with only the Joker(the main character) on the hardest difficulty, I beat ascension 20 heart with Defect in Slay the Spire 
