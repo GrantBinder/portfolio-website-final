@@ -9,7 +9,6 @@ body {
   background-position: center;
   background-repeat: no-repeat;
 }
-
 .projectPage{
     min-height: 100vh;
     background-color: hsl(40,100%,57%);
@@ -33,7 +32,61 @@ body {
 .homeHeader a:hover {
   opacity: 0.7;
 }
-
+.projectHomePage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 7680 / 4800;   /* code fixes crop issue */
+  background-image: url('/portfolioConspiracyBoardupd.png');
+  background-size: 100% 100%;
+  background-position: top center;
+  background-repeat: no-repeat;
+  container-type: inline-size;
+}
+.sheepButton a,
+.sheepButton a:visited {
+  position: absolute;
+  margin: 0;
+  top: 49.5%;
+  left: 62.5%;
+  rotate: -3.2deg;
+  font-size: 15px;
+  color: black;
+  font-family: fantasy;
+  text-decoration: none;
+}
+.sheepButton a:hover {
+  opacity: 0.7;
+}
+.dartButton a,
+.dartButton a:visited {
+  position: absolute;
+  margin: 0;
+  top: 53%;
+  left: 23.4%;
+  rotate: 6.8deg;
+  font-size: 15px;
+  color: black;
+  font-family: fantasy;
+  text-decoration: none;
+}
+.dartButton a:hover {
+  opacity: 0.7;
+}
+.portfolioButton a,
+.portfolioButton a:visited {
+  position: absolute;
+  margin: 0;
+  top: 73%;
+  left: 44%;
+  rotate: 1deg;
+  font-size: 15px;
+  color: black;
+  font-family: fantasy;
+  text-decoration: none;
+}
+.portfolioButton a:hover {
+  opacity: 0.7;
+}
 .backHome a,
 .backHome a:visited {
   font-size: 32px;
