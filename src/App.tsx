@@ -51,7 +51,9 @@ function About(){
         about myself are that I beat Persona 5 Royal(a TTRPG with a party size of 4) with only the Joker(the main character) on the hardest difficulty, I beat ascension 20 heart with Defect in Slay the Spire 
         first try, and I am #857(there are over 200,000 players total on the leaderboard) on the global leaderboard in the level Zipline in Neon White. I've always loved any game that 
         requires patience and strategy, and it is the same way I approach coding knowing that if I don't plan ahead and get frustrated when things go wrong my code will end up working well  
-        and looking clean/effecient in the end.
+        and looking clean/effecient in the end. The art for my website is entirely made by me and I had a lot of fun making it when I was bored. The home screen art is inspired by the menu of Persona 
+        3 reloaded, and I tried drawing myself in that image changing how it looked. The background drawing on the portfolio page was inspired by the crime-scene/conspiracy boards that are often 
+        in detective movies which I thought would be a cool way of displaying my projects. I drew these on Krita using keyboard and mouse which took some time to learn. 
         </div>
     )
 }
